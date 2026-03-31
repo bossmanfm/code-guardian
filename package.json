@@ -1,0 +1,19 @@
+{
+  "name": "code-guardian",
+  "version": "1.0.0",
+  "description": "Multi-check code quality scanner for security, secrets, and best practices",
+  "main": "src/guardian.js",
+  "bin": {
+    "guard": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "keywords": ["code", "quality", "security", "scanner", "lint"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0"
+  }
+}
